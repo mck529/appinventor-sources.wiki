@@ -1,1 +1,12 @@
-Blocks in AppVis
+These are all the blocks currently in AppVis:
+
+UploadDataSetSucceeded
+UploadDataSetFailed
+
+AppendToDataSet
+GetDataSetsByField
+GetNumberPendingUploads
+GetTime
+GetVisURL
+GetVisWithControlsURL
+UploadDataSet
