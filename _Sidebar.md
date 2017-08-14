@@ -3,9 +3,9 @@
 [Installation](https://github.com/mck529/appinventor-sources/wiki/installation)
 
 **Designer Properties**
-- ContributorKey[a](https://github.com/mck529/appinventor-sources/wiki/)
-- ProjectID[a](https://github.com/mck529/appinventor-sources/wiki/)
-- VisType[a](https://github.com/mck529/appinventor-sources/wiki/)
+- [ContributorKey](https://github.com/mck529/appinventor-sources/wiki/contributorkey)
+- [ProjectID](https://github.com/mck529/appinventor-sources/wiki/projectid)
+- [VisType](https://github.com/mck529/appinventor-sources/wiki/vistype)
 
 **Blocks**
 - [UploadDataSetSucceeded](https://github.com/mck529/appinventor-sources/wiki/uploaddatasetstatus)
