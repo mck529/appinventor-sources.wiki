@@ -3,16 +3,15 @@
 [Installation](https://github.com/mck529/appinventor-sources/wiki/installation)
 
 **Designer Properties**
-- ContributorKey
-- ProjectID
-- VisType
+- ContributorKey[a](https://github.com/mck529/appinventor-sources/wiki/)
+- ProjectID[a](https://github.com/mck529/appinventor-sources/wiki/)
+- VisType[a](https://github.com/mck529/appinventor-sources/wiki/)
 
 **Blocks**
-- UploadDataSetSucceeded
-- UploadDataSetFailed
-- GetDataSetsByField
-- GetNumberPendingUploads
-- GetTime
-- GetVisURL & GetVisWithControlsURL
-- UploadDataSet
-- AppendDataSet
+- [UploadDataSetSucceeded & UploadDataSetFailed](https://github.com/mck529/appinventor-sources/wiki/uploaddatasetstatus)
+- [GetDataSetsByField](https://github.com/mck529/appinventor-sources/wiki/datasetsbyfield)
+- [GetNumberPendingUploads](https://github.com/mck529/appinventor-sources/wiki/pendinguploads)
+- [GetTime](https://github.com/mck529/appinventor-sources/wiki/time)
+- [GetVisURL & GetVisWithControlsURL](https://github.com/mck529/appinventor-sources/wiki/visurl)
+- [UploadDataSet](https://github.com/mck529/appinventor-sources/wiki/uploaddataset)
+- [AppendDataSet](https://github.com/mck529/appinventor-sources/wiki/appenddataset)
