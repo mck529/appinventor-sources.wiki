@@ -1,5 +1,7 @@
 [Home](https://github.com/mck529/appinventor-sources/wiki)
 
+[Installation](https://github.com/mck529/appinventor-sources/wiki/Installation)
+
 [Designer Properties](https://github.com/mck529/appinventor-sources/properties)
 - ContributorKey
 - ProjectID
