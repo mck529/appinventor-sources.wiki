@@ -1,7 +1,3 @@
-Welcome
+[Home](https://github.com/mck529/appinventor-sources/wiki)
 
-About
-
-Designer
-
-Blocks
+[Blocks](https://github.com/mck529/appinventor-sources/wiki/blocks)
