@@ -2,12 +2,12 @@
 
 [Installation](https://github.com/mck529/appinventor-sources/wiki/installation)
 
-[Designer Properties](https://github.com/mck529/appinventor-sources/properties)
+**Designer Properties**
 - ContributorKey
 - ProjectID
 - VisType
 
-[Blocks](https://github.com/mck529/appinventor-sources/wiki/blocks)
+**Blocks**
 - UploadDataSetSucceeded
 - UploadDataSetFailed
 - GetDataSetsByField
