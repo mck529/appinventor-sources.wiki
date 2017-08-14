@@ -1,13 +1,13 @@
 This is the repository for AppVis, an extension for MIT's App Inventor 2. 
 App Inventor 2 is a tool used to create mobile apps for use on Android devices.
 
-You can find App Inventor 2 here:
-http://ai2.appinventor.mit.edu
+[App Inventor 2](http://ai2.appinventor.mit.edu)
 
 This wiki exists for purpose of documentation for AppVis, an extension for usage of App Inventor 2 in 
 conjunction with iSENSE.
 
 iSENSE is a web data visualization tool, created with the hope that it would be used in middle and high school level classrooms to teach math and science. It was and continues to be developed by students at UMass Lowell.
 
-You can find iSENSE here: 
-http://isenseproject.org
+[iSENSE](http://isenseproject.org)
+
+AppVis connects App Inventor 2 apps with the iSENSE database. With AppVis, App Inventor 2 apps are able to upload data sets to a project, and retrieve a URL of a visualization of a project. To install, you simply need to 
