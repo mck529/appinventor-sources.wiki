@@ -13,6 +13,6 @@
 - [GetDataSetsByField](https://github.com/mck529/appinventor-sources/wiki/datasetsbyfield)
 - [GetNumberPendingUploads](https://github.com/mck529/appinventor-sources/wiki/pendinguploads)
 - [GetTime](https://github.com/mck529/appinventor-sources/wiki/time)
-- [GetVisURL & GetVisWithControlsURL](https://github.com/mck529/appinventor-sources/wiki/visurl)
+- [GetVisURL and GetVisWithControlsURL](https://github.com/mck529/appinventor-sources/wiki/visurl)
 - [UploadDataSet](https://github.com/mck529/appinventor-sources/wiki/uploaddataset)
 - [AppendDataSet](https://github.com/mck529/appinventor-sources/wiki/appenddataset)
