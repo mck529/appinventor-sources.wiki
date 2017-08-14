@@ -8,7 +8,8 @@
 - VisType[a](https://github.com/mck529/appinventor-sources/wiki/)
 
 **Blocks**
-- [UploadDataSetSucceeded & UploadDataSetFailed](https://github.com/mck529/appinventor-sources/wiki/uploaddatasetstatus)
+- [UploadDataSetSucceeded](https://github.com/mck529/appinventor-sources/wiki/uploaddatasetsucceeded)
+- [UploadDataSetFailed](https://github.com/mck529/appinventor-sources/wiki/uploaddatasetfailed)
 - [GetDataSetsByField](https://github.com/mck529/appinventor-sources/wiki/datasetsbyfield)
 - [GetNumberPendingUploads](https://github.com/mck529/appinventor-sources/wiki/pendinguploads)
 - [GetTime](https://github.com/mck529/appinventor-sources/wiki/time)
