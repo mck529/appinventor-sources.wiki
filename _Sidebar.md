@@ -2,6 +2,8 @@
 
 [Installation](https://github.com/mck529/appinventor-sources/wiki/installation)
 
+[Setting up iSENSE](https://github.com/mck529/appinventor-sources/wiki
+
 [Designer Properties](https://github.com/mck529/appinventor-sources/wiki/contributorkey)
 - ContributorKey
 - ProjectID
