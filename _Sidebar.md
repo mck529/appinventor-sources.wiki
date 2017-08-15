@@ -2,7 +2,7 @@
 
 [Installation](https://github.com/mck529/appinventor-sources/wiki/installation)
 
-[Setting up iSENSE](https://github.com/mck529/appinventor-sources/wiki/iSENSE-Setup)
+[Setting up iSENSE](https://github.com/mck529/appinventor-sources/wiki/Setting-up-iSENSE)
 
 [Designer Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties)
 - ContributorKey
