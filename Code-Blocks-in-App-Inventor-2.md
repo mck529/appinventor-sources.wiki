@@ -15,4 +15,33 @@ UploadDataSetFailed
 
 Procedure Blocks
 
+UploadDataSet
+- This block creates a new data set on a given iSENSE project. It takes three different inputs.
+DataSetName: desired name for the data set. 
+Fields: takes a list of text inputs corresponding to the iSENSE project's fields. Needs to match up exactly, case-sensitive.
+Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it. 
+Below is an example of a completed UploadDataSet block, alongside the Fields as they show up on the iSENSE page.
 
+[image]
+
+AppendDataSet
+- This block will append a new row of data to an existing data set. This block takes three different inputs.
+DataSetID: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
+Fields: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
+Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it.
+Below is an example of a completed AppendDataSet block, and one method of retrieving Data Set IDs.
+
+[image]
+
+GetDataSetsByField
+- This block will return a list of data inputs of a particular fields in the iSENSE project. Takes one input.
+Field: The field name of the field you wish to retrieve data from.
+So, if we were to upload the number '5' three times into the data set on a particular number field, "Count"
+If we used the GetDataSetsByField, we would be returned with a list with the contents [5, 5, 5].
+
+GetTime
+- This block is intended for use with UploadDataSet and AppendDataSet. This block returns the current time in the same format used for the Timestamp field type in iSENSE. If you want to upload any data on a project that uses Timestamp, you would use this block. If you try to send the time in a different format, it will not work.
+
+GetVisURL
+- Returns a URL of the current Project. Will include all data sets. This will be in presentation mode, which will hide the top menu bar where you can select different visualization types
+- This block will automatically use the VisType property, which is explained more on the Properties page. See [here Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties-in-App-Inventor-2).
