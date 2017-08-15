@@ -4,12 +4,12 @@
 
 [Setting up iSENSE](https://github.com/mck529/appinventor-sources/wiki
 
-[Designer Properties](https://github.com/mck529/appinventor-sources/wiki/contributorkey)
+[Designer Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties)
 - ContributorKey
 - ProjectID
 - VisType
 
-[Blocks](https://github.com/mck529/appinventor-sources/wiki/Blocks-in-App-Inventor-2)
+[Blocks](https://github.com/mck529/appinventor-sources/wiki/Code-Blocks)
 - UploadDataSetSucceeded
 - UploadDataSetFailed
 - GetDataSetsByField
