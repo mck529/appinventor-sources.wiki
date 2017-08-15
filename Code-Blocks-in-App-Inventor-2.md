@@ -3,7 +3,7 @@ This page serves to explain the various blocks able for use in the Blocks page o
 If you would like to learn about the various designer properties that need to be configured, please click the link below.
 [Designer Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties-in-App-Inventor-2)
 
-_**Control Blocks**_
+# _**Control Blocks**_
 
 **UploadDataSetSucceeded**
 - Event triggers when there is a successful data set upload or append. (See UploadDataSet and AppendDataSet below)
