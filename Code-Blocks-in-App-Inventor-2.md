@@ -17,7 +17,7 @@ Procedure Blocks
 
 UploadDataSet
 - This block creates a new data set on a given iSENSE project. It takes three different inputs.
-DataSetName: desired name for the data set. 
+* * DataSetName: desired name for the data set. 
 Fields: takes a list of text inputs corresponding to the iSENSE project's fields. Needs to match up exactly, case-sensitive.
 Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it. 
 Below is an example of a completed UploadDataSet block, alongside the Fields as they show up on the iSENSE page.
@@ -26,9 +26,9 @@ Below is an example of a completed UploadDataSet block, alongside the Fields as 
 
 AppendDataSet
 - This block will append a new row of data to an existing data set. This block takes three different inputs.
-DataSetID: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
-Fields: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
-Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it.
+* DataSetID: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
+* Fields: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
+* Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it.
 Below is an example of a completed AppendDataSet block, and one method of retrieving Data Set IDs.
 
 [image]
