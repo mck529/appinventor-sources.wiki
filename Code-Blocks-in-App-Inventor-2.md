@@ -3,32 +3,32 @@ This page serves to explain the various blocks able for use in the Blocks page o
 If you would like to learn about the various designer properties that need to be configured, please click the link below.
 [Designer Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties-in-App-Inventor-2)
 
-Control Blocks
+_**Control Blocks**_
 
-UploadDataSetSucceeded
+**UploadDataSetSucceeded**
 - Event triggers when there is a successful data set upload or append. (See UploadDataSet and AppendDataSet below)
 - Has one variable to be accessed, DataSetID. When you use UploadDataSet and it succeeds, you will get back the Data Set ID associated with that particular upload. This DataSetID can then be used with the AppendDataSet block to add additional rows to a data set.
 
-UploadDataSetFailed
+**UploadDataSetFailed**
 - Event triggers when there is a failed attempt of data set upload or append. (See UploadDataSet and AppendDataSet below)
 - Note that this event is NOT flagged when the app is attempting to upload without a signal. This only occurs when the uploading has been attempted with a signal, and there is an error in code blocks or in the way the iSENSE project is configured.
 
-Procedure Blocks
+_**Procedure Blocks**_
 
-UploadDataSet
+**UploadDataSet**
 - This block creates a new data set on a given iSENSE project. It takes three different inputs.
-- DataSetName: desired name for the data set. 
-- Fields: takes a list of text inputs corresponding to the iSENSE project's fields. Needs to match up exactly, case-sensitive.
-- Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it. 
+- _DataSetName_: desired name for the data set. 
+- _Fields_: takes a list of text inputs corresponding to the iSENSE project's fields. Needs to match up exactly, case-sensitive.
+- _Data_: takes a list of inputs. Needs to match up with the order of the Fields list directly above it. 
 - Below is an example of a completed UploadDataSet block, alongside the Fields as they show up on the iSENSE page.
 
 [image]
 
-AppendDataSet
+**AppendDataSet**
 - This block will append a new row of data to an existing data set. This block takes three different inputs.
-- DataSetID: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
-- Fields: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
-- Data: takes a list of inputs. Needs to match up with the order of the Fields list directly above it.
+- _DataSetID_: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
+- _Fields_: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
+- _Data_: takes a list of inputs. Needs to match up with the order of the Fields list directly above it.
 Below is an example of a completed AppendDataSet block, and one method of retrieving Data Set IDs.
 
 [image]
