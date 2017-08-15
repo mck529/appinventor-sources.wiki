@@ -1,4 +1,4 @@
-This page serves to explain the various blocks able for use in the Blocks page of App Inventor.
+This page serves to explain the various blocks able for use in the Blocks page of App Inventor 2 for the iSENSEPublisher extension.
 
 If you would like to learn about the various designer properties that need to be configured, please click the link below.
 [Designer Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties-in-App-Inventor-2)
