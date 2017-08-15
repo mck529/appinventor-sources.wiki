@@ -5,17 +5,17 @@ If you would like to learn about the various designer properties that need to be
 
 # _**Control Blocks**_
 
-**UploadDataSetSucceeded**
+## **UploadDataSetSucceeded**
 - Event triggers when there is a successful data set upload or append. (See UploadDataSet and AppendDataSet below)
 - Has one variable to be accessed, DataSetID. When you use UploadDataSet and it succeeds, you will get back the Data Set ID associated with that particular upload. This DataSetID can then be used with the AppendDataSet block to add additional rows to a data set.
 
-**UploadDataSetFailed**
+## **UploadDataSetFailed**
 - Event triggers when there is a failed attempt of data set upload or append. (See UploadDataSet and AppendDataSet below)
 - Note that this event is NOT flagged when the app is attempting to upload without a signal. This only occurs when the uploading has been attempted with a signal, and there is an error in code blocks or in the way the iSENSE project is configured.
 
-_**Procedure Blocks**_
+# _**Procedure Blocks**_
 
-**UploadDataSet**
+## **UploadDataSet**
 - This block creates a new data set on a given iSENSE project. It takes three different inputs.
 - _DataSetName_: desired name for the data set. 
 - _Fields_: takes a list of text inputs corresponding to the iSENSE project's fields. Needs to match up exactly, case-sensitive.
@@ -24,7 +24,7 @@ _**Procedure Blocks**_
 
 [image]
 
-**AppendDataSet**
+## **AppendDataSet**
 - This block will append a new row of data to an existing data set. This block takes three different inputs.
 - _DataSetID_: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
 - _Fields_: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
@@ -33,15 +33,15 @@ Below is an example of a completed AppendDataSet block, and one method of retrie
 
 [image]
 
-GetDataSetsByField
+## **GetDataSetsByField**
 - This block will return a list of data inputs of a particular fields in the iSENSE project. Takes one input.
-Field: The field name of the field you wish to retrieve data from.
-So, if we were to upload the number '5' three times into the data set on a particular number field, "Count"
+- _Field_: The field name of the field you wish to retrieve data from.
+- So, if we were to upload the number '5' three times into the data set on a particular number field, "Count"
 If we used the GetDataSetsByField, we would be returned with a list with the contents [5, 5, 5].
 
-GetTime
+## **GetTime**
 - This block is intended for use with UploadDataSet and AppendDataSet. This block returns the current time in the same format used for the Timestamp field type in iSENSE. If you want to upload any data on a project that uses Timestamp, you would use this block. If you try to send the time in a different format, it will not work.
 
-GetVisURL
+## **GetVisURL**
 - Returns a URL of the current Project. Will include all data sets. This will be in presentation mode, which will hide the top menu bar where you can select different visualization types
 - This block will automatically use the VisType property, which is explained more on the Properties page. See [here Properties](https://github.com/mck529/appinventor-sources/wiki/Designer-Properties-in-App-Inventor-2).
