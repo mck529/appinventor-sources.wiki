@@ -15,7 +15,7 @@ The key is what you will use on AppInventor, so that it will have permission to 
 
 You're now all set to upload onto iSENSE from your App Inventor app! 
 
-## How to Change the default visualization
+## How to Change the Default Visualization in iSENSE
 - The default visualization is what is going to be shown when you click the "Visualize" button on an iSENSE webpage, or if you use the GetVisURL block without entering a desired VisType.
 
 1. Go onto your iSENSE project, and click "Visualize" with all of your data sets selected.
