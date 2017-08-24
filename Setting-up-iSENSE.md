@@ -14,3 +14,12 @@ The key is what you will use on AppInventor, so that it will have permission to 
 5. In AppInventor, import the extension, and edit the ContributorKey & ProjectID to be exactly what's on your project. 
 
 You're now all set to upload onto iSENSE from your App Inventor app! 
+
+## How to Change the default visualization
+- The default visualization is what is going to be shown when you click the "Visualize" button on an iSENSE webpage, or if you use the GetVisURL block without entering a desired VisType.
+
+1. Go onto your iSENSE project, and click "Visualize" with all of your data sets selected.
+2. Make any adjustments you want on your final default visualization, you can change the type of visualization, the grouping options, the filtering, etc.
+3. On the bottom of the menu on the left side of the menu on the left, there is a section called "Save". Click that, and then the blue "Make Default" button. 
+
+Once you've done that, the default visualization should have changed to whatever you were viewing when you clicked the button. If you'd like to test it for yourself, go back to the project page, and click the "Visualize" button again, it should show you your default visualization. 
