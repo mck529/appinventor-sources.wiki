@@ -1,6 +1,6 @@
 This is a brief page that will explain how to set up your iSENSE project for use with App Inventor 2. What you need to know to set up a project, access your contributor key, find your project ID, and change the default visualization.
 
-# How to Create a Project and get the Contributor Key/ProjectID
+## How to Create a Project and get the Contributor Key/ProjectID
 1. Log into iSENSE, and create a new project.
 
 2. When on the project, right below where the name of the project is listed, there will be a settings button with a gear on it, click that.
