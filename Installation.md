@@ -1,4 +1,4 @@
-How to Install AppVis into App Inventor 2
+# How to Install AppVis into App Inventor 2
 
 1. Start a new project on App Inventor 2 where you would like to use AppVis.
 
@@ -7,12 +7,12 @@ Click that, and then click where it says "Import Extension".
 
 3. You will be prompted to either import an extension from your computer, or use a URL.
 
-Import from Computer:
+## Import from Computer:
 4a. If you navigate to the iSENSE webpage [here](http://isenseproject.org), you'll see an orange area on the bottom right talking about AppVis. If you click the part that reads "Get the App Inventor Extension", the .aix will be downloaded to your computer.
 
 5a. Drag the .aix file that was downloaded onto your app inventor page, or click "Browse" to navigate to where you saved the .aix file.
 
-Using a URL:
+## Using a URL:
 4a. Simply copy and paste the link below:
 
 http://isenseproject.org/aix
