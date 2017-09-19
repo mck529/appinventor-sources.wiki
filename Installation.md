@@ -10,6 +10,7 @@ Click that, and then click where it says "Import Extension".
 ## Import from Computer:
 4. If you navigate to the iSENSE webpage [here](http://isenseproject.org), you'll see an orange area on the bottom right talking about AppVis. If you click the part that reads "Get the App Inventor Extension", the .aix will be downloaded to your computer.
 Or, you can click here to download it.
+
 [Download Extension](http://isenseproject.org/aix)
 
 5. Drag the .aix file that was downloaded onto your app inventor page, or click "Browse" to navigate to where you saved the .aix file.
