@@ -18,4 +18,4 @@ Click that, and then click where it says "Import Extension".
 http://isenseproject.org/aix
 
 ## 
-And click import. iSENSEPublisher should be installed, and can be dragged into the Viewer just as any other regular component. 
+And click "Import". iSENSEPublisher should be installed, and can be dragged into the Viewer just as any other regular component. 
