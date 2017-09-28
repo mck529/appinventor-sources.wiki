@@ -2,7 +2,7 @@ This is a brief page that will explain how to set up your iSENSE project for use
 
 ## How to Create a Project and get the Contributor Key and ProjectID
 1. Log into iSENSE, and create a new project.
-![](appinventor-sources/wiki_images/Create_a_Project.png)
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/Create_a_Project.png?raw=true)
 
 2. When on the project, right below where the name of the project is listed, there will be a settings button with a gear on it, click that.
 
