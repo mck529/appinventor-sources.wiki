@@ -4,15 +4,19 @@ This is a brief page that will explain how to set up your iSENSE project for use
 1. Log into iSENSE, and create a new project.
 ![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/Create_a_Project.png?raw=true)
 
-2. When on the project, right below where the name of the project is listed, there will be a settings button with a gear on it, click that.
+2. When on the project, right below where the name of the project is listed, there will be a settings button with a gear on it, click that button.
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/SettingsToEditConKey.png?raw=true)
 
 3. You'll want to create a new "Label and Contributor Key" 
 The label will show up on your data set, with whatever you selected.
 The key is what you will use on AppInventor, so that it will have permission to access your project.
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/Label_Key_Edit.png?raw=true)
 
 4. You'll also want to remember the project ID. You can view this listed on the main project page, or in the URL, at any point when you are on the project.
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/Project_ID.png?raw=true)
 
-5. In AppInventor, import the extension, and edit the ContributorKey & ProjectID to be exactly what's on your project. 
+5. In AppInventor, import the extension, and edit the ContributorKey & ProjectID to be exactly what's on your project.
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/AddedKeyID.png?raw=true)
 
 You're now all set to upload onto iSENSE from your App Inventor app! 
 
