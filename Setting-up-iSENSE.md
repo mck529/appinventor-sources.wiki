@@ -35,6 +35,6 @@ You're now all set to upload onto iSENSE from your App Inventor app!
 
 3. On the bottom of the menu on the left side of the menu on the left, there is a section called "Save". Click that, and then the blue "Make Default" button. 
 
-![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/MakeDefault.png?raw=true)
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/MakeDefaultButton.png?raw=true)
 
 Once you've done that, the default visualization should have changed to whatever you were viewing when you clicked the button. If you'd like to test it for yourself, go back to the project page, and click the "Visualize" button again, it should show you your default visualization. 
