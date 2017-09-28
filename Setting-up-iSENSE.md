@@ -16,6 +16,7 @@ The key is what you will use on AppInventor, so that it will have permission to 
 ![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/Project_ID.png?raw=true)
 
 5. In AppInventor, import the extension, and edit the ContributorKey & ProjectID to be exactly what's on your project.
+
 ![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/AddedKeyID.png?raw=true)
 
 You're now all set to upload onto iSENSE from your App Inventor app! 
