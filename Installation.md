@@ -25,3 +25,4 @@ http://isenseproject.org/aix
 
 ## 
 And click "Import". iSENSEPublisher should be installed, and can be dragged into the Viewer just as any other regular component. 
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/iSENSEPublisher_Added.png?raw=true)
