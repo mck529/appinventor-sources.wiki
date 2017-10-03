@@ -5,6 +5,8 @@ If you would like to learn about the various designer properties that need to be
 
 # _**Control Blocks**_
 
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/ControlBlocks.png?raw=true)
+
 ## **UploadDataSetSucceeded**
 - Event triggers when there is a successful data set upload or append. (See UploadDataSet and AppendDataSet below)
 - Has one variable to be accessed, DataSetID. When you use UploadDataSet and it succeeds, you will get back the Data Set ID associated with that particular upload. This DataSetID can then be used with the AppendDataSet block to add additional rows to a data set.
@@ -14,6 +16,8 @@ If you would like to learn about the various designer properties that need to be
 - Note that this event is NOT flagged when the app is attempting to upload without a signal. This only occurs when the uploading has been attempted with a signal, and there is an error in code blocks or in the way the iSENSE project is configured.
 
 # _**Procedure Blocks**_
+
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/ProcedureBlocks.png?raw=true)
 
 ## **UploadDataSet**
 - This block creates a new data set on a given iSENSE project. It takes three different inputs.
