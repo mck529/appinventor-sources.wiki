@@ -40,6 +40,7 @@ If you would like to learn about the various designer properties that need to be
 - _DataSetID_: The data set ID of the data set you wish to append to. After using the UploadDataSet blcok, this ID can be accessed by using the UploadDataSetSucceeded block. 
 - _Fields_: takes a list of text inputs corresponding to the iSENSE project fields. Needs to match up exactly, is case-sensitive.
 - _Data_: takes a list of inputs. Needs to match up with the order of the Fields list directly above it.
+- Note, however, you can not append to any data sets that were not uploaded using your current Contributor Key. 
 Below is an example of a completed AppendDataSet block, and one method of retrieving Data Set IDs.
 
 [image]
