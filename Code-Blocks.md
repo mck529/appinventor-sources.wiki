@@ -48,10 +48,16 @@ Below is an example of a completed AppendDataSet block, and one method of retrie
 - This block will return a list of data inputs of a particular fields in the iSENSE project. Takes one input.
 - _Field_: The field name of the field you wish to retrieve data from.
 
-- To give an example, if we were to upload the number '5' three times into the data set on a particular number field, "Count"
+- To give an example, we uploaded three data sets with the number '5' as their value for the "Favorite Number" number field.
 - If we used the GetAllDataFromProjectByField, we would be returned with a list with the contents [5, 5, 5].
 
 ## **GetAllDataFromDataSetByField**
+- This block will return a list of data inputs of a particular fields for one particular data set in the iSENSE project. Takes two inputs.
+- _DataSetID_: The data set ID of the data set you wish to retrieve data from.
+- _Field_: The field name of the field you wish to retrieve data from.
+
+- To give an example, we uploaded three data sets with the number '5' as their value for the "Favorite Number" number field.
+- If we used the GetAllDataFromProjectByDataSet for one particular data set, we would only get one '5' as opposed to all three uploaded for the entire project.
 
 ## **GetAllDataSetIDs**
 
