@@ -30,7 +30,7 @@ If you would like to learn about the various designer properties that need to be
 
 - How can we set up our UploadDataSet block to work with these particular fields?
 
-Viewed below is an example. Notice that "Name" is the first element in the List for "Field" and for "Data" is a particular name, in this case, "Michael". The arrows show how the points in the list for "Field" and list for "Data" pair off.
+- Viewed below is an example. Notice that "Name" is the first element in the List for "Field" and for "Data" is a particular name, in this case, "Michael". The arrows show how the points in the list for "Field" and list for "Data" pair off.
 
 ![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/UploadDataSet.png?raw=true)
 
