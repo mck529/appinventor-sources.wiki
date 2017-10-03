@@ -30,7 +30,8 @@ If you would like to learn about the various designer properties that need to be
 
 - How can we set up our UploadDataSet block to work with these particular fields?
 
-- Viewed below is an example. Notice that "Name" is the first element in the List for "Field" and for "Data" is a particular name, in this case, "Michael". The arrows show how the points in the list for "Field" and list for "Data" pair off.
+- Viewed below is an example. Notice that "Name" is the first element in the List for "Field" and for "Data" is a particular name, in this case, "Michael". The arrows show how the points in the list for "Field" and list for "Data" pair off. 
+- Note that the order of field names on the iSENSE project page and our App Inventor block are not the same. The order of the Fields on the App Inventor project does not matter, as long as the Field names have the same spelling and capitalization as the ones on the iSENSE webpage.
 
 ![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/UploadDataSet.png?raw=true)
 
