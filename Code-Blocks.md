@@ -44,11 +44,16 @@ Below is an example of a completed AppendDataSet block, and one method of retrie
 
 [image]
 
-## **GetDataSetsByField**
+## **GetAllDataFromProjectByField**
 - This block will return a list of data inputs of a particular fields in the iSENSE project. Takes one input.
 - _Field_: The field name of the field you wish to retrieve data from.
-- So, if we were to upload the number '5' three times into the data set on a particular number field, "Count"
-If we used the GetDataSetsByField, we would be returned with a list with the contents [5, 5, 5].
+
+- To give an example, if we were to upload the number '5' three times into the data set on a particular number field, "Count"
+- If we used the GetAllDataFromProjectByField, we would be returned with a list with the contents [5, 5, 5].
+
+## **GetAllDataFromDataSetByField**
+
+## **GetAllDataSetIDs**
 
 ## **GetTime**
 - This block is intended for use with UploadDataSet and AppendDataSet. This block returns the current time in the same format used for the Timestamp field type in iSENSE. If you want to upload any data on a project that uses Timestamp, you would use this block. If you try to send the time in a different format, it will not work.
