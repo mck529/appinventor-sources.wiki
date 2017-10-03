@@ -60,6 +60,7 @@ Below is an example of a completed AppendDataSet block, and one method of retrie
 - If we used the GetAllDataFromProjectByDataSet for one particular data set, we would only get one '5' as opposed to all three uploaded for the entire project.
 
 ## **GetAllDataSetIDs**
+- This block will return a list of all Data Set IDs from all Data Sets associated with a particular iSENSE project. 
 
 ## **GetTime**
 - This block is intended for use with UploadDataSet and AppendDataSet. This block returns the current time in the same format used for the Timestamp field type in iSENSE. If you want to upload any data on a project that uses Timestamp, you would use this block. If you try to send the time in a different format, it will not work.
