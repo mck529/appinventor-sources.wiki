@@ -25,8 +25,9 @@ If you would like to learn about the various designer properties that need to be
 - _Fields_: takes a list of text inputs corresponding to the iSENSE project's fields. Needs to match up exactly, case-sensitive.
 - _Data_: takes a list of inputs. Needs to match up with the order of the Fields list directly above it. 
 - Below is an example of a completed UploadDataSet block, alongside the Fields as they show up on the iSENSE page.
+Note the arrows showing that the order of the Fields must match the order of the Data 
 
-[image]
+![](https://github.com/mck529/appinventor-sources/blob/extension/wiki_images/UploadDataSet.png?raw=true)
 
 ## **AppendDataSet**
 - This block will append a new row of data to an existing data set. This block takes three different inputs.
