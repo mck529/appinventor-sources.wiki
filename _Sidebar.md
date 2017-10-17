@@ -20,4 +20,4 @@
 - UploadDataSet
 - AppendDataSet
 
-[Manual Testing](https://github.com/mck529/appinventor-sources/wiki/Manual_Testing)
+[Manual Testing](https://github.com/mck529/appinventor-sources/wiki/Manual-Testing)
