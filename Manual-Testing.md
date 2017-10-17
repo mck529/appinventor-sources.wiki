@@ -7,7 +7,7 @@ Here are some various .aia files that will be used to test functionality of cert
       **isenseproject.org/aix**
 
 3. Create an iSENSE project of your own to perform tests with. Specifications for each project's fields are listed with each test app. Make sure your Project ID and Contributor Key that are put into App Inventor match from the project that you created.
-4. Make sure to test apps both on the companion and installed from an APK and make sure that particular feature works
+4. Make sure to test apps both on the companion and installed from an APK and make sure that all of the iSENSE related features work fine.
 
 
 # Current Test Apps
