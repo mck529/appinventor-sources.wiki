@@ -21,3 +21,5 @@
 - AppendDataSet
 
 [Manual Testing](https://github.com/mck529/appinventor-sources/wiki/Manual-Testing)
+
+[Notes for Future Developers](https://github.com/mck529/appinventor-sources/wiki/Notes-For-Future-Developers)
