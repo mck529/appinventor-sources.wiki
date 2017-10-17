@@ -12,7 +12,7 @@ iSENSE is a web data visualization tool, created with the hope that it would be 
 
 [iSENSE GitHub](https://github.com/isenseDev/rSENSE)
 
-AppVis connects App Inventor 2 apps with the iSENSE database. With AppVis, App Inventor 2 apps are able to upload data sets to a project, and retrieve a URL of a visualization of a project. 
+AppVis connects App Inventor 2 apps with the iSENSE database. With AppVis, App Inventor 2 apps are able to interact with iSENSE projects. Various features include uploading data sets, appending to them, and retrieving a URL to be able to view them.
 
 If you would like to download or use this extension, you can find it on the iSENSE homepage or from this link:
 
