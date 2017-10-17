@@ -4,7 +4,7 @@ Here are some various .aia files that will be used to test functionality of cert
 1. Download the .aia and import it into App Inventor 2.
 2. Update the extension by importing the newest version. You can either choose to import from your computer or use the following url:
 
-**isenseproject.org/aix**
+      **isenseproject.org/aix**
 
 3. Create an iSENSE project of your own to perform tests with. Specifications for each project's fields are listed with each test app. Make sure your Project ID and Contributor Key match from the project that you created.
 4. Make sure to test apps both on the companion and installed from an APK and make sure that particular feature works
